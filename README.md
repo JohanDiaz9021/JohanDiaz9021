@@ -77,12 +77,20 @@ Plataforma web que centraliza la planeación, la ejecución y el costo real del 
 - 🔐 RBAC con aislamiento de datos financieros, cookies HttpOnly/SameSite, Helmet/CSP, bcrypt y rate limiting
 - ✅ +40 migraciones SQL versionadas y **+1.100 pruebas automatizadas** (unitarias, integración y E2E con Playwright)
 
-#### 🤖 Módulo de Prospección Comercial con IA <sub>· en desarrollo a mi cargo</sub>
-Microservicio integrado al CRM corporativo multi-tenant, con **IA y humano en el circuito**.
+#### 🎯 [Módulo de Prospección Comercial con IA](https://github.com/JohanDiaz9021/Prospeccion-Comercial-Automatizada-con-IA-para-CRM) <sub>· a mi cargo</sub>
+Microservicio Spring Boot + micro-frontend Angular integrado al CRM corporativo multi-tenant. Automatiza la prospección de punta a punta, con **IA y una persona decidiendo en el medio**:<br/>
+<sub>🔎 Búsqueda → 🔓 Desbloqueo → ✍️ Borrador con IA → ✅ Aprobación → 📤 Envío → 📬 Respuestas → 📊 Resumen semanal</sub>
 
 - 🧭 Lideré el análisis funcional y la planeación: 200 h, 5 roles, 3 APIs licenciadas, 8 fases, 50 tareas y 11 riesgos con mitigación. La dirección aprobó el alcance, la arquitectura y el presupuesto
-- 🧠 **Gemini 2.5 Flash** califica prospectos de 0 a 100 y redacta mensajes usando solo evidencias guardadas
+- 🔎 **Búsqueda sin costo:** un asistente en lenguaje natural convierte frases como *"gerentes de TI de clínicas en Bogotá"* en filtros con **Gemini** y busca en Apollo sin gastar créditos. Solo se paga al desbloquear a quien se elige
+- ✍️ **Correos redactados por IA:** Gemini adapta un mensaje base a cada prospecto, acepta ajustes (*"más formal, ofrece soporte de SAP"*) y el correo se edita como texto normal, sin ver HTML
+- 🛡️ **Humano en el circuito:** nada se envía sin aprobación, se aprueba en lote y el HTML se sanea con OWASP
+- 📤 **Envío que cuida el buzón:** cola con límite diario, espera entre correos, horario permitido, exclusiones, bajas y rebotes
+- 📬 **Buzón real con Microsoft Graph:** lee respuestas, rebotes y quejas, y entrega al vendedor a quien responde
+- 📊 **Resumen semanal:** embudo, tasas con semáforo y créditos del mes en pantalla, y el mismo resumen por correo cada lunes
+- 🏗️ Eureka, Feign con Resilience4j, OAuth2/JWT, jobs programados, configuración versionada, credenciales en AWS SSM y micro-frontend con **Module Federation** y sistema de diseño propio
 - ⚖️ Protección de datos desde el diseño, validada con el área legal (Ley 1581 de 2012 y Ley 2300 de 2023): lista de bajas permanente, minimización de datos y trazabilidad de cada aprobación
+- ✅ **+60 clases de prueba** en el backend, con Gemini y Apollo simulados
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
@@ -96,6 +104,11 @@ Microservicio integrado al CRM corporativo multi-tenant, con **IA y humano en el
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket_Pipelines-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Module Federation](https://img.shields.io/badge/Module_Federation-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
+![Apollo](https://img.shields.io/badge/Apollo.io-1F2937?style=flat-square)
+![AWS SSM](https://img.shields.io/badge/AWS_SSM-232F3E?style=flat-square)
 
 <sub>🔒 El código de estos proyectos es privado de la empresa.</sub>
 
