@@ -110,7 +110,6 @@ Microservicio Spring Boot + micro-frontend Angular integrado al CRM corporativo 
 ![Apollo](https://img.shields.io/badge/Apollo.io-1F2937?style=flat-square)
 ![AWS SSM](https://img.shields.io/badge/AWS_SSM-232F3E?style=flat-square)
 
-<sub>🔒 El código de estos proyectos es privado de la empresa.</sub>
 
 </td>
 </tr>
