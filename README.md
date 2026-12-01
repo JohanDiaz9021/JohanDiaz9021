@@ -66,7 +66,7 @@ const johan = {
 ### 🏢 GTC Corporation
 **Full Stack Developer con enfoque en IA y Automatización** · <sub>Innovación e IA · ago. 2026 – actualidad · Cali</sub>
 
-#### 📊 Sistema de Costos y Planeación
+#### 📊 Sistema de Costos y Planeación <sub>· a mi cargo</sub>
 Plataforma web que centraliza la planeación, la ejecución y el costo real del portafolio de proyectos. La usan a diario la gerencia, el CEO y los PMs, y **reemplazó el seguimiento manual en Excel**.
 
 - ⚙️ +70 endpoints REST y **35 indicadores** de gestión y financieros
@@ -77,7 +77,7 @@ Plataforma web que centraliza la planeación, la ejecución y el costo real del 
 - 🔐 RBAC con aislamiento de datos financieros, cookies HttpOnly/SameSite, Helmet/CSP, bcrypt y rate limiting
 - ✅ +40 migraciones SQL versionadas y **+1.100 pruebas automatizadas** (unitarias, integración y E2E con Playwright)
 - 
-#### 🎯 [Automatización de Prospectos con IA](https://github.com/JohanDiaz9021/Prospeccion-Comercial-Automatizada-con-IA-para-CRM) <sub>· a mi cargo</sub>
+#### 🎯 Automatizacion de Prospectos con IA <sub>· a mi cargo</sub>
 Microservicio Spring Boot + micro-frontend Angular integrado al CRM corporativo multi-tenant. Automatiza la prospección de punta a punta, con **IA y una persona decidiendo en el medio**:<br/>
 <sub>🔎 Búsqueda → 🔓 Desbloqueo → ✍️ Borrador con IA → ✅ Aprobación → 📤 Envío → 📬 Respuestas → 📊 Resumen semanal</sub>
 
