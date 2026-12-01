@@ -2,7 +2,7 @@
 
 <h1>👨‍💻 Johan Sebastián Díaz Caicedo</h1>
 
-<h3>Full Stack Developer · IA aplicada · Automatización de procesos</h3>
+<h3>Full Stack Developer con enfoque en IA y Automatización</h3>
 
 <p>🎓 Ingeniería de Sistemas · Universidad Icesi &nbsp;|&nbsp; 📍 Cali, Colombia</p>
 
@@ -18,8 +18,8 @@
 <table>
 <tr>
 <td width="58%" valign="middle">
-
-Soy desarrollador **Full Stack** y estoy en último semestre de **Ingeniería de Sistemas** en la Universidad Icesi (grado esperado: febrero 2027, promedio 4.3/5.0).
+  
+Soy **Full Stack Developer con enfoque en IA y automatización** y estoy en último semestre de **Ingeniería de Sistemas** en la Universidad Icesi (grado esperado: febrero 2027, promedio 4.3/5.0).
 
 Construyo plataformas web, APIs y automatizaciones que **reemplazan procesos manuales en empresas reales**. Me gusta participar en todo el ciclo: levantar requerimientos, planear y presupuestar el trabajo, diseñar la arquitectura, desarrollar, probar y desplegar.
 
@@ -33,7 +33,7 @@ Construyo plataformas web, APIs y automatizaciones que **reemplazan procesos man
 
 ```ts
 const johan = {
-  rol: "Desarrollador de IA y Automatización",
+  rol: "Full Stack Developer · IA y Automatización",
   area: "Innovación e IA",
   empresa: "GTC Corporation",
   universidad: "Icesi · 4.3/5.0",
@@ -64,7 +64,7 @@ const johan = {
 <td>
 
 ### 🏢 GTC Corporation
-**Desarrollador Full Stack y Automatización** · Innovación e IA · <sub>ago. 2026 – actualidad · Cali</sub>
+**Full Stack Developer con enfoque en IA y Automatización** · <sub>Innovación e IA · ago. 2026 – actualidad · Cali</sub>
 
 #### 📊 Sistema de Costos y Planeación
 Plataforma web que centraliza la planeación, la ejecución y el costo real del portafolio de proyectos. La usan a diario la gerencia, el CEO y los PMs, y **reemplazó el seguimiento manual en Excel**.
@@ -76,8 +76,8 @@ Plataforma web que centraliza la planeación, la ejecución y el costo real del 
 - 📄 Reportes automáticos en PDF, Excel y HTML, snapshots históricos y auditoría de cambios
 - 🔐 RBAC con aislamiento de datos financieros, cookies HttpOnly/SameSite, Helmet/CSP, bcrypt y rate limiting
 - ✅ +40 migraciones SQL versionadas y **+1.100 pruebas automatizadas** (unitarias, integración y E2E con Playwright)
-
-#### 🎯 [Módulo de Prospección Comercial con IA](https://github.com/JohanDiaz9021/Prospeccion-Comercial-Automatizada-con-IA-para-CRM) <sub>· a mi cargo</sub>
+- 
+#### 🎯 [Automatización de Prospectos con IA](https://github.com/JohanDiaz9021/Prospeccion-Comercial-Automatizada-con-IA-para-CRM) <sub>· a mi cargo</sub>
 Microservicio Spring Boot + micro-frontend Angular integrado al CRM corporativo multi-tenant. Automatiza la prospección de punta a punta, con **IA y una persona decidiendo en el medio**:<br/>
 <sub>🔎 Búsqueda → 🔓 Desbloqueo → ✍️ Borrador con IA → ✅ Aprobación → 📤 Envío → 📬 Respuestas → 📊 Resumen semanal</sub>
 
