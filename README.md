@@ -83,6 +83,7 @@ Microservicio Spring Boot + micro-frontend Angular integrado al CRM corporativo 
 
 - 🧭 Lideré el análisis funcional y la planeación: 200 h, 5 roles, 3 APIs licenciadas, 8 fases, 50 tareas y 11 riesgos con mitigación. La dirección aprobó el alcance, la arquitectura y el presupuesto
 - 🔎 **Búsqueda sin costo:** un asistente en lenguaje natural convierte frases como *"gerentes de TI de clínicas en Bogotá"* en filtros con **Gemini** y busca en Apollo sin gastar créditos. Solo se paga al desbloquear a quien se elige
+- 🎛️ **Interfaz de búsqueda con sistema de diseño:** listas con casillas, slider de tamaño, chips y chat con IA
 - ✍️ **Correos redactados por IA:** Gemini adapta un mensaje base a cada prospecto, acepta ajustes (*"más formal, ofrece soporte de SAP"*) y el correo se edita como texto normal, sin ver HTML
 - 🛡️ **Humano en el circuito:** nada se envía sin aprobación, se aprueba en lote y el HTML se sanea con OWASP
 - 📤 **Envío que cuida el buzón:** cola con límite diario, espera entre correos, horario permitido, exclusiones, bajas y rebotes
@@ -95,7 +96,6 @@ Microservicio Spring Boot + micro-frontend Angular integrado al CRM corporativo 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat-square)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
