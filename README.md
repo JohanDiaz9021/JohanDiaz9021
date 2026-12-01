@@ -94,6 +94,8 @@ Plataforma web que centraliza la planeación, la ejecución y el costo real del 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/Bitbucket_Pipelines-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
+
 - 
 #### 🎯 Automatizacion de Prospectos con IA <sub>· a mi cargo</sub>
 Microservicio Spring Boot + micro-frontend Angular integrado al CRM corporativo multi-tenant. Automatiza la prospección de punta a punta, con **IA y una persona decidiendo en el medio**:<br/>
