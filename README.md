@@ -152,7 +152,7 @@ Microservicio Spring Boot + micro-frontend Angular integrado al CRM corporativo 
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 [SIGMA](https://github.com/JohanDiaz9021/REEMPLAZAR-SIGMA)
+### 🎓 [SIGMA](https://github.com/JohanDiaz9021/SistemaGestionDeMonitorias.git)
 <sub>Proyecto de grado · equipo de 3</sub>
 
 Plataforma que digitaliza el ciclo completo de monitorías académicas: convocatoria, postulación, selección, seguimiento y evaluación. Participé en frontend, backend, base de datos, arquitectura, QA y despliegue.
@@ -173,7 +173,7 @@ Plataforma que digitaliza el ciclo completo de monitorías académicas: convocat
 </td>
 <td width="50%" valign="top">
 
-### 🛒 [Retail Analytics](https://github.com/JohanDiaz9021/REEMPLAZAR-RETAIL)
+### 🛒 [Retail Analytics](https://github.com/JohanDiaz9021/Retail-Transactions.git)
 <sub>Ingeniería de datos y Machine Learning</sub>
 
 Pipeline ETL de punta a punta con arquitectura Bronze-Silver-Gold sobre las ventas de 4 tiendas durante 6 meses.
@@ -196,7 +196,7 @@ Pipeline ETL de punta a punta con arquitectura Bronze-Silver-Gold sobre las vent
 <tr>
 <td width="50%" valign="top">
 
-### 🧑‍💼 [Nexo RRHH](https://github.com/JohanDiaz9021/REEMPLAZAR-NEXO-RRHH)
+### 🧑‍💼 [Nexo RRHH](https://github.com/JohanDiaz9021/Plataforma-Inteligente-de-Gestion-de-Talento-y-Reclutamiento-.git)
 <sub>Plataforma de reclutamiento · full stack (monorepo) · arquitectura y base técnica</sub>
 
 Base técnica de una plataforma para agencias de selección de personal que cubre el proceso de punta a punta:<br/>
@@ -220,7 +220,7 @@ Base técnica de una plataforma para agencias de selección de personal que cubr
 </td>
 <td width="50%" valign="top">
 
-### 🧍 [Reconocimiento de actividades humanas](https://github.com/JohanDiaz9021/REEMPLAZAR-HAR)
+### 🧍 [Reconocimiento de actividades humanas](https://github.com/JohanDiaz9021/human-activity-posture-analysis.git)
 <sub>Visión por computadora · metodología CRISP-DM</sub>
 
 Clasifica en tiempo real 5 movimientos desde la cámara del navegador: caminar hacia adelante, regresar, girar, sentarse y ponerse de pie.
@@ -242,7 +242,7 @@ Clasifica en tiempo real 5 movimientos desde la cámara del navegador: caminar h
 <tr>
 <td width="50%" valign="top">
 
-### 💸 [Lendly](https://github.com/JohanDiaz9021/REEMPLAZAR-LENDLY)
+### 💸 [Lendly](https://github.com/JohanDiaz9021/Lendly.git)
 <sub>App de préstamos multiplataforma · Flutter · MVP del módulo de cuentas</sub>
 
 Base de una app de préstamos ("lend" = prestar) que funciona en **Android, iOS, Web, Windows, macOS y Linux** con un solo código. Esta primera versión tiene el módulo completo de cuentas de usuario, sobre el que se montarán las funciones de préstamo.<br/>
@@ -265,6 +265,7 @@ Base de una app de préstamos ("lend" = prestar) que funciona en **Android, iOS,
 </td> <td width="50%" valign="top">
 🧪 Agente QA con IA
 
+### 💸 [Agente QA con IA](https://github.com/JohanDiaz9021/JohanQA.git)
 <sub>Asistente de pruebas con IA · Python + Streamlit · la IA propone, la persona decide</sub>
 
 Convierte una historia de usuario (o la descripción de un proyecto) en un plan de pruebas priorizado, con las preguntas que haría al equipo y una estimación de tiempo, y lo exporta para revisión humana:<br/> <sub>📝 Historia → 🧩 Casos y ambigüedades → ✏️ Revisión humana → 📤 Excel / Gherkin / Jira / Xray → 🤖 Pruebas pytest</sub>
