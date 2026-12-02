@@ -263,7 +263,6 @@ Base de una app de préstamos ("lend" = prestar) que funciona en **Android, iOS,
 
 
 </td> <td width="50%" valign="top">
-🧪 Agente QA con IA
 
 ### 💸 [Agente QA con IA](https://github.com/JohanDiaz9021/JohanQA.git)
 <sub>Asistente de pruebas con IA · Python + Streamlit · la IA propone, la persona decide</sub>
