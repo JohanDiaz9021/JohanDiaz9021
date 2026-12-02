@@ -262,31 +262,21 @@ Base de una app de préstamos ("lend" = prestar) que funciona en **Android, iOS,
 ![Material Design](https://img.shields.io/badge/Material_Design-757575?style=flat-square&logo=materialdesign&logoColor=white)
 
 
-### 🧪 [Agente QA con IA](https://github.com/JohanDiaz9021/NOMBRE-DEL-REPO)
+</td> <td width="50%" valign="top">
+🧪 Agente QA con IA
+
 <sub>Asistente de pruebas con IA · Python + Streamlit · la IA propone, la persona decide</sub>
 
-Convierte una historia de usuario (o la descripción de un proyecto) en un plan de pruebas priorizado, con las preguntas que haría al equipo y una estimación de tiempo, y lo exporta para revisión humana:
+Convierte una historia de usuario (o la descripción de un proyecto) en un plan de pruebas priorizado, con las preguntas que haría al equipo y una estimación de tiempo, y lo exporta para revisión humana:<br/> <sub>📝 Historia → 🧩 Casos y ambigüedades → ✏️ Revisión humana → 📤 Excel / Gherkin / Jira / Xray → 🤖 Pruebas pytest</sub>
 
-📝 Historia → 🧩 Casos y ambigüedades → ✏️ Revisión humana → 📤 Excel / Gherkin / Jira / Xray → 🤖 Pruebas pytest
-
-- 🧠 **Casos, ambigüedades y supuestos** de cada historia, con prioridad y capa (web o API); lo que la historia no dice queda como pregunta, no como dato inventado
-- ✍️ **Generador de historias:** a partir de la descripción de un proyecto propone historias y preguntas; cada una la **edita y aprueba una persona** antes de pasar al agente
-- 🛡️ **Código donde basta el código:** ids, estructura, casos genéricos y tiempos los calcula el código; la IA solo hace lo específico. Valida datos inventados y criterios vagos
-- ⏱️ **Estimación de tiempo** con escala calibrada con 6 casos cronometrados (provisional, con muestra pequeña y documentada como tal)
-- 💸 **Caché de respuestas** para Gemini y Claude: la misma consulta no gasta cuota (plan gratuito: 20 solicitudes al día)
-- 🐞 **Agente de pruebas:** escribe y ejecuta pytest contra una API con errores sembrados; **detectó 4 de 5** con 14 % de pruebas inválidas (una corrida, Gemini 2.5 Flash)
-- 📏 **Evaluador propio:** criterios fijados antes de medir y pruebas con mutaciones; los límites y lo que no funcionó están en la bitácora
-- ✅ **341 pruebas automáticas** y CI en GitHub Actions; interfaz con modo demo (resultados reales guardados, sin clave)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
+🧠 Casos, ambigüedades y supuestos de cada historia, con prioridad y capa (web o API); lo que la historia no dice queda como pregunta, no como dato inventado
+✍️ Generador de historias: a partir de la descripción de un proyecto propone historias y preguntas; cada una la edita y aprueba una persona antes de pasar al agente
+🛡️ Código donde basta el código: ids, estructura, casos genéricos y tiempos los calcula el código; la IA solo hace lo específico. Valida datos inventados y criterios vagos
+⏱️ Estimación de tiempo con escala calibrada con 6 casos cronometrados (provisional, con muestra pequeña y documentada como tal)
+💸 Caché de respuestas para Gemini y Claude: la misma consulta no gasta cuota (plan gratuito: 20 solicitudes al día)
+🐞 Agente de pruebas: escribe y ejecuta pytest contra una API con errores sembrados; detectó 4 de 5 con 14% de pruebas inválidas (una corrida, Gemini 2.5 Flash)
+📏 Evaluador propio: criterios fijados antes de medir y pruebas con mutaciones; los límites y lo que no funcionó están en la bitácora
+✅ 341 pruebas automáticas y CI en GitHub Actions; interfaz con modo demo (resultados reales guardados, sin clave)
 
 
 </td>
