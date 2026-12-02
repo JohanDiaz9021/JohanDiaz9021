@@ -261,6 +261,14 @@ Base de una app de préstamos ("lend" = prestar) que funciona en **Android, iOS,
 ![Provider](https://img.shields.io/badge/Provider-5E5B9F?style=flat-square)
 ![Material Design](https://img.shields.io/badge/Material_Design-757575?style=flat-square&logo=materialdesign&logoColor=white)
 
+</td>
+<td width="50%" valign="top">
+
+
+</td>
+</tr>
+</table>
+
 ### 🧪 [Agente QA con IA](https://github.com/JohanDiaz9021/NOMBRE-DEL-REPO)
 <sub>Asistente de pruebas con IA · Python + Streamlit · la IA propone, la persona decide</sub>
 
